@@ -1,0 +1,11 @@
+# 底本及讀者說明 / Source and reader notes
+
+底本：Wellcome Collection, London，EPH++81，State of the Gloucester Infirmary for the year 1820.（[1821]；帳目年度為1820）。館方書目：https://wellcomecollection.org/works/khd95jmt。官方 IIIF manifest：https://iiif.wellcomecollection.org/presentation/v2/b16621827。館方媒體權利標示為 Public Domain Mark 1.0；本資料不隨附掃描影像。Credit: State of the Gloucester Infirmary for the year 1820. Public Domain Mark. Source: Wellcome Collection.
+兩幅官圖為折頁正反面：官圖1 左頁為印刷頁4、右頁為印刷頁1；官圖2 左頁為印刷頁2、右頁為印刷頁3。JSON、TEI、外交式 text.txt 保留原官圖順序與實體版面欄位；text-reading.txt 僅依印刷頁1、2、3、4的邏輯次序排列，保留各頁內從原件辨讀的順序。兩份TXT均可由JSON欄位與 folio_regions 回算；原件無印刷頁碼處不冒造數字。館方兩幅 canvas 標籤均為「-」，本版以 canvas 1、canvas 2 區辨，而非將之冒充印刷頁。
+本館藏身分的定向查重未找到可用全文；不代表全球不存在其他人工轉錄。未做人類全文雙校、專家審定、同儕審查或辨識準確率量測。
+
+Source: Wellcome Collection, London, EPH++81. State of the Gloucester Infirmary for the year 1820. Catalogued as published in [1821]; accounts for 1820. Catalogue: https://wellcomecollection.org/works/khd95jmt. Official IIIF manifest: https://iiif.wellcomecollection.org/presentation/v2/b16621827. Wellcome identifies the source media with Public Domain Mark 1.0; no scans or crops are distributed. The original folded-sheet canvas order is preserved in JSON, TEI, and the diplomatic TXT: canvas 1 shows folios 4 and 1, canvas 2 shows folios 2 and 3. The logical reading TXT follows printed folios 1–4, using explicit physical-region anchors; it does not change the official image sequence. A targeted duplicate search did not locate a usable transcription, but cannot prove the absence of other human transcriptions. No human full-text double collation, expert validation, peer review, or measured transcription accuracy is claimed.
+
+本版共有 1,044 個來源定位單元，當中 811 個單元另有資料表欄位表示，29 個疑讀範圍及 15 個缺讀範圍。37 個裁定單元留疑。訂戶／教區項目有 573 筆；年度認捐、實繳及欠繳年數從原件保留，空白或無法確讀欄位不當作零。不同帳目及名錄有不同欄位；資料表欄位與文字須併讀。
+
+The edition contains 1,044 source-anchored units, 811 with additional structured table cells, 29 uncertainty spans and 15 gaps. 37 adjudicated units remain unresolved. The list has 573 subscriber/parish entries. Annual subscription, payment and arrears are preserved in source notation; blank and unreadable cells are not converted to zero. Table fields vary with the source table; consult both the structured fields and transcription.

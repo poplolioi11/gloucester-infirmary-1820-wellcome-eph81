@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《State of the Gloucester Infirmary for the year 1820》：格洛斯特醫院1820年度報告（Wellcome Collection EPH++81） / State of the Gloucester Infirmary for the Year 1820: Transcription from Wellcome Collection, London (EPH++81)",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "The annual report of Gloucester Infirmary for 1820, catalogued as published in [1821], is a record of charitable hospital administration and finance in England. It includes institutional purposes and rules, officers, annual inpatient and outpatient figures, receipts and payments, the proposed lunatic asylum fund, and lists of subscribers and benefactors. It supports research into British hospital history, medical philanthropy, local society, and nineteenth-century hospital administration. The four printed folios are anchored to the two official folded-sheet canvases, with diplomatic and logical reading order kept distinct. Uncertain readings and source marks are retained; expert validation is not claimed. The dataset provides JSON, diplomatic and folio-ordered TXT, TEI P5, source annotations, and citation metadata, with 1,044 anchored units and 573 subscriber/parish entries.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "英國醫學史",
+    "British Medical History",
+    "醫院史",
+    "Hospital History",
+    "醫療慈善",
+    "Medical Philanthropy",
+    "醫療行政",
+    "Hospital Administration",
+    "地方史",
+    "Local History",
+    "史料轉錄",
+    "Historical Transcription",
+    "帳目",
+    "Hospital Accounts",
+    "精神醫學史",
+    "History of Psychiatry",
+    "醫療財務",
+    "Medical Finance"
+  ],
+  "doi": "10.5281/zenodo.25113392",
+  "url": "https://doi.org/10.5281/zenodo.25113392"
+}
